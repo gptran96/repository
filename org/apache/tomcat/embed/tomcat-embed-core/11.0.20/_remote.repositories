@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Dec 02 16:29:29 GMT+07:00 2026
+tomcat-embed-core-11.0.20-sources.jar>central=
+tomcat-embed-core-11.0.20.jar>central=
+tomcat-embed-core-11.0.20.pom>central=
